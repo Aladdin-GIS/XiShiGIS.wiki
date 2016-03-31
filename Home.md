@@ -1,1 +1,5 @@
-Welcome to the XiShiGIS wiki!
+此文档为WEBAPI说明文档。
+
+***
+
+作为前后台开发人员开发系统功能的依据，请保证版本最新。
